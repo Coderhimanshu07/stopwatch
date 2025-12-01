@@ -1,7 +1,3 @@
-<img width="538" height="538" alt="logo" src="https://github.com/user-attachments/assets/ce9e49ca-965d-404e-aec6-fe4b9839b12f" />
-
-
-
 # Neon Stopwatch ⏱️  
 A modern, neon-themed stopwatch web application with analog animation, lap recording, and a clean UI.
 
